@@ -1,0 +1,105 @@
+{
+  "checkpoint": "model_1000.pt",
+  "episodes": 10,
+  "seed": 42,
+  "successes": 0,
+  "grasps": 0,
+  "mean_inference_reward": 631.8317944288253,
+  "mean_final_distance_m": 0.36792296735678975,
+  "mean_max_joint_displacement_rad": 0.9404151439666748,
+  "success_threshold_m": 0.05,
+  "grasp_threshold_z_m": 0.2,
+  "video_error": null,
+  "details": [
+    {
+      "episode": 1,
+      "seed": 42,
+      "reward": 467.3272182941437,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.22826174401888763,
+      "max_joint_displacement_rad": 1.303900957107544
+    },
+    {
+      "episode": 2,
+      "seed": 43,
+      "reward": 653.4967629313469,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.38690854634833727,
+      "max_joint_displacement_rad": 1.0462507009506226
+    },
+    {
+      "episode": 3,
+      "seed": 44,
+      "reward": 625.1161462068558,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.42474300449529157,
+      "max_joint_displacement_rad": 0.8744031190872192
+    },
+    {
+      "episode": 4,
+      "seed": 45,
+      "reward": 670.6451286077499,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.37331723900119584,
+      "max_joint_displacement_rad": 0.710031270980835
+    },
+    {
+      "episode": 5,
+      "seed": 46,
+      "reward": 638.7015441656113,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.3968711759768037,
+      "max_joint_displacement_rad": 0.9576418995857239
+    },
+    {
+      "episode": 6,
+      "seed": 47,
+      "reward": 729.669528067112,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.29833779476216765,
+      "max_joint_displacement_rad": 0.7604246735572815
+    },
+    {
+      "episode": 7,
+      "seed": 48,
+      "reward": 632.7715054154396,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.3629170842376086,
+      "max_joint_displacement_rad": 0.9679098129272461
+    },
+    {
+      "episode": 8,
+      "seed": 49,
+      "reward": 616.3347406387329,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.43564459221837415,
+      "max_joint_displacement_rad": 0.8528112173080444
+    },
+    {
+      "episode": 9,
+      "seed": 50,
+      "reward": 636.2068802714348,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.38867219027005906,
+      "max_joint_displacement_rad": 0.9017300605773926
+    },
+    {
+      "episode": 10,
+      "seed": 51,
+      "reward": 648.048489689827,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.38355630223917203,
+      "max_joint_displacement_rad": 1.0290477275848389
+    }
+  ]
+}

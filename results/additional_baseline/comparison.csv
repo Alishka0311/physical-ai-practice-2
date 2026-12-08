@@ -1,0 +1,5 @@
+﻿configuration,num_envs,obs_normalization,full_reset,mean_reward,sr,training_sec,evidence
+original,1024,False,False,691.24,0/10,1564.4,../evidence/baseline/
+normalized_1024,1024,True,False,703.07,0/10,1534.582616055,normalized_1024/
+normalized_2048,2048,True,False,701.1,0/10,2380.7,normalized_2048_final_output.txt
+full_reset_1024,1024,True,True,637.36,0/10,1596,full_reset_1024/console.txt

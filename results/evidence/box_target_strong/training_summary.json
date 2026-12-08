@@ -1,0 +1,19 @@
+{
+  "experiment": "box_target_strong",
+  "num_envs": 1024,
+  "max_iters": 1001,
+  "seed": 1,
+  "device": "cuda:0",
+  "learning_rate": 0.001,
+  "reward_scales": {
+    "box_target": 40.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "reward_key": "box_target",
+  "reward_value": 40.0,
+  "num_steps_per_env": 40,
+  "training_seconds": 1544.6422245990002,
+  "resume_count": 0
+}

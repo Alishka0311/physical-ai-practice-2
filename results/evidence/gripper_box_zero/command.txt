@@ -1,0 +1,2 @@
+/content/physicalai_p2_py312/bin/python -u train.py --exp_name gripper_box_zero --num_envs 1024 --max_iters 1001 --seed 1 --device cuda:0 --reward-key gripper_box --reward-value 0.0
+/content/physicalai_p2_py312/bin/python -u evaluate.py --checkpoint logs/gripper_box_zero/model_1000.pt --episodes 10 --seed 42 --device cuda:0 --preview-episodes 2

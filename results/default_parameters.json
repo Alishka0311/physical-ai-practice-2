@@ -1,0 +1,21 @@
+{
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "learning_rate": 0.001,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "torch_device": "cuda:0",
+  "jax_devices": "[CudaDevice(id=0)]",
+  "versions": {
+    "playground": "0.1.0",
+    "jax": "0.6.2",
+    "mujoco": "3.5.0",
+    "mujoco-mjx": "3.5.0",
+    "rsl-rl-lib": "5.0.1",
+    "torch": "2.8.0+cu128"
+  }
+}

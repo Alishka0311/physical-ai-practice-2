@@ -1,0 +1,15 @@
+# Версии из Dockerfile проекта; RSL-RL фиксируется по используемому API distribution_cfg.
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+playground[learning]==0.1.0
+rsl-rl-lib==5.0.1
+jax[cuda12]==0.6.2
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+numpy==2.2.6
+brax==0.12.5
+flax==0.10.7
+orbax-checkpoint==0.11.22
+imageio[ffmpeg]==2.37.3
+tensorboard==2.21.0
+matplotlib

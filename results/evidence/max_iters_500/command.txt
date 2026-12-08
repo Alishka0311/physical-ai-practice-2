@@ -1,0 +1,2 @@
+/content/physicalai_p2_py312/bin/python -u train.py --exp_name max_iters_500 --num_envs 1024 --max_iters 500 --seed 1 --device cuda:0
+/content/physicalai_p2_py312/bin/python -u evaluate.py --checkpoint logs/max_iters_500/model_499.pt --episodes 10 --seed 42 --device cuda:0 --preview-episodes 2
